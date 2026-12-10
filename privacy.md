@@ -20,6 +20,9 @@ Daily Spanish collects no personal data. Nothing you do in the app leaves your p
   downloaded.
 - **No internet.** The app has no permission to use the internet. It cannot send anything
   anywhere. It has no account, no ads, no analytics and no crash reporting.
+- **Links.** The source links in the app, such as a word's Wiktionary entry, open in your
+  web browser. The site you open sees that visit as with any web page; the app itself sends
+  nothing.
 - **Android backup.** If you have turned on backup in your phone's settings, Android may
   include the app's settings and practice list in your phone's backup to your Google account,
   so they come back when you set up a new phone. This is done by Android under your Google
@@ -32,7 +35,7 @@ Daily Spanish collects no personal data. Nothing you do in the app leaves your p
 
 ## Sources
 
-The words come from Wiktionary, Tatoeba, ELELex (UCLouvain) and FrequencyWords
+The words come from Wiktionary, Tatoeba and FrequencyWords
 (OpenSubtitles); the app lists them, with their licenses, under About. These sources are
 not contacted by the app.
 
